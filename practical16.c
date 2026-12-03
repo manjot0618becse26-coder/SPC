@@ -1,7 +1,7 @@
 /* Experiment No. 16: Star patterns - (a) left-aligned triangle (b) right-aligned triangle */
 #include <stdio.h>
 
-int main()
+int main() 
 {
     int i, j, n = 6;
 
