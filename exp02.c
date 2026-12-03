@@ -8,5 +8,5 @@ int main()
 {
     // This is a single-line comment
     printf("Hello, C!\n");   // printf() displays text
-    return 0;               // 0 means successful execution
+    return 0;               // 0 means successful execution 
 }
