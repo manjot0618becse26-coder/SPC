@@ -1,5 +1,5 @@
 /* Experiment No. 21: auto, static, register and extern variables */
-#include <stdio.h>
+#include <stdio.h> 
 
 int count = 10;                 // global variable (extern linkage)
 
